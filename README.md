@@ -183,6 +183,24 @@ uv run fastapi dev main.py
 
 Tables are created automatically on startup. Open http://127.0.0.1:8000/docs.
 
+### Run with Docker
+
+Set these additional values in the root `.env` file. Use the same PostgreSQL credentials for the database container and the API:
+
+```env
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=change-this-password
+POSTGRES_DB=ExpenseTracker
+```
+
+Compose connects the API to the database using the `db` service name; the `DATABASE_URL` in `.env` is overridden for the container. Start both services with:
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:8000/docs. Stop the services with `docker compose down`; the database volume is retained.
+
 ### Example session
 
 ```text
