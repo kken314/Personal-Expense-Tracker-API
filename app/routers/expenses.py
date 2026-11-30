@@ -1,10 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException, Response, status
 from typing import List
 from sqlalchemy.orm import Session
-from database import get_db
-import models
-import schemas
-import auth_utils
+from app.database import get_db
+from app import models
+from app import schemas
+from app import auth_utils
 
 router = APIRouter(
     prefix="/expenses",

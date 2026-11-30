@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
-import models
-import schemas
-import auth_utils
+from app import models
+from app import schemas
+from app import auth_utils
 
 router = APIRouter(
     prefix="/users",

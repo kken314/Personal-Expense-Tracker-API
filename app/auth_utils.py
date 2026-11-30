@@ -6,8 +6,8 @@ from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.orm import Session
 from datetime import datetime, timedelta, timezone
 import jwt
-from database import get_db
-import models
+from app.database import get_db
+from app import models
 
 load_dotenv()
 

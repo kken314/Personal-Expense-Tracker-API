@@ -1,7 +1,7 @@
 from fastapi import FastAPI
-import models
-from database import engine
-from routers import categories, expenses, users, auth
+from app import models
+from app.database import engine
+from app.routers import categories, expenses, users, auth
 
 models.Base.metadata.create_all(bind=engine)
 
